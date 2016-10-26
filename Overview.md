@@ -1,0 +1,1 @@
+This project was designed for the CS 146 Spring 2016 class. The inspiration for the game came from Hearthstone with influences from the gameplay of Pokemon, Magic the Gathering, and Yu-Gi-Oh card games.  
